@@ -1,0 +1,184 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDUAI | Aprende sin límites</title>
+  <meta name="theme-color" content="#080d1b">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+<div class="layout">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">E</div>
+      <div>
+        <b>EDUAI</b>
+        <small>INTELIGENCIA EDUCATIVA</small>
+      </div>
+    </div>
+
+    <button id="newChat" class="new">
+      ＋ Crear nuevo chat
+    </button>
+
+    <p class="label">MENÚ PRINCIPAL</p>
+
+    <button class="nav active" data-prompt="Ayúdame con una tarea escolar.">
+      🏠　Inicio educativo
+    </button>
+
+    <button class="nav" data-prompt="Ayúdame a estudiar y comprender este tema.">
+      🤖　Chat con EDUAI
+    </button>
+
+    <p class="label">HERRAMIENTAS</p>
+
+    <button class="nav" data-prompt="Investiga este tema con fuentes confiables.">
+      🔎　Investigación
+    </button>
+
+    <button class="nav" data-prompt="Explícame este ejercicio de matemáticas paso a paso.">
+      📐　Matemáticas
+    </button>
+
+    <button class="nav" data-prompt="Ayúdame a crear un informe escolar.">
+      📄　Trabajos y documentos
+    </button>
+
+    <button class="nav" data-prompt="Ayúdame a preparar una exposición.">
+      🎤　Exposiciones
+    </button>
+
+    <button class="nav" data-prompt="Ayúdame a resumir este texto.">
+      📝　Resúmenes
+    </button>
+
+    <div class="sidebar-bottom">
+      <div class="hint">
+        <span>💡</span>
+        <b>Aprender es crecer</b>
+        <p>Tu compañero educativo para descubrir nuevas ideas cada día.</p>
+      </div>
+
+      <div class="profile">
+        <div class="avatar">E</div>
+        <div>
+          <b>Estudiante</b>
+          <small>Cuenta educativa</small>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <header>
+      <div>
+        <b>Mi espacio de aprendizaje</b>
+        <small>Tu asistente inteligente</small>
+      </div>
+      <span>✦ Primaria · Secundaria</span>
+    </header>
+
+    <section class="content">
+
+      <div id="welcome" class="welcome">
+
+        <div class="hero">✦</div>
+
+        <p class="eyebrow">TU FUTURO COMIENZA AQUÍ</p>
+
+        <h1>
+          ¡Hola! Soy <em>EDUAI</em>
+        </h1>
+
+        <p class="intro">
+          Estoy aquí para ayudarte a aprender, investigar,
+          resolver problemas y crear grandes proyectos.
+        </p>
+
+        <div class="section-heading">
+          <h2>¿Qué vamos a aprender hoy?</h2>
+          <p>Elige una herramienta para comenzar.</p>
+        </div>
+
+        <div class="cards">
+
+          <button data-prompt="Explícame un tema de matemáticas paso a paso.">
+            <span class="card-icon">📐</span>
+            <b>Matemáticas</b>
+            <small>Resuelve ejercicios y aprende paso a paso.</small>
+            <span class="card-arrow">↗</span>
+          </button>
+
+          <button data-prompt="Investiga este tema con fuentes confiables.">
+            <span class="card-icon">🔎</span>
+            <b>Investigación</b>
+            <small>Descubre información y nuevos conocimientos.</small>
+            <span class="card-arrow">↗</span>
+          </button>
+
+          <button data-prompt="Ayúdame a elaborar un informe escolar.">
+            <span class="card-icon">📚</span>
+            <b>Trabajos escolares</b>
+            <small>Crea informes, proyectos y documentos.</small>
+            <span class="card-arrow">↗</span>
+          </button>
+
+          <button data-prompt="Ayúdame a preparar una exposición.">
+            <span class="card-icon">🎤</span>
+            <b>Exposiciones</b>
+            <small>Prepara presentaciones y guiones.</small>
+            <span class="card-arrow">↗</span>
+          </button>
+
+        </div>
+      </div>
+
+      <div id="messages" class="messages"></div>
+
+      <div class="composer-area">
+        <form id="form">
+
+          <label for="file-input" class="attach-button" title="Adjuntar archivos">
+            ＋
+          </label>
+
+          <input
+            type="file"
+            id="file-input"
+            hidden
+            multiple
+            accept=".pdf,.doc,.docx,.txt,.png,.jpg,.jpeg,.webp"
+          >
+
+          <textarea
+            id="input"
+            rows="1"
+            placeholder="Pregúntale algo a EDUAI..."
+          ></textarea>
+
+          <button id="send" type="submit">↑</button>
+        </form>
+
+        <div id="file-preview" class="file-preview"></div>
+
+        <p class="disclaimer">
+          ✦ EDUAI · Tu compañero de aprendizaje.
+          Verifica siempre la información importante.
+        </p>
+      </div>
+
+    </section>
+  </main>
+
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
+
+<

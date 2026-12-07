@@ -1,0 +1,38 @@
+EDUAI + GROK — CONEXIÓN SEGURA
+
+ANTES DE EMPEZAR
+Se necesita Windows, Node.js LTS y una clave API xAI. Como la API puede generar cargos, un padre/madre/tutor debe participar en la creación de la cuenta, revisar los precios y configurar límites de gasto.
+
+INSTALACIÓN
+1. Extrae el ZIP.
+2. Abre la carpeta EDUAI_Grok en Visual Studio Code.
+3. Ve a Terminal > New Terminal.
+4. Ejecuta: npm install
+5. Copia .env.example y crea un archivo llamado .env en la misma carpeta raíz.
+6. El adulto responsable coloca la clave API privada en XAI_API_KEY dentro de .env.
+7. Ejecuta: npm start
+8. Abre Chrome en http://localhost:3000
+
+SEGURIDAD
+- Nunca pegues la clave API en este chat ni la pongas en public/app.js o index.html.
+- No compartas el archivo .env ni lo subas a Internet.
+- .gitignore excluye .env.
+- No configures pagos ni compres créditos sin la participación de tu adulto responsable.
+
+QUÉ FUNCIONA EN ESTA ENTREGA
+- Chat conectado al endpoint oficial de xAI Responses API.
+- Modelo predeterminado: grok-4.7 (puede cambiarse en .env).
+- Herramienta web_search habilitada para investigar en Internet.
+- Instrucciones adaptativas para primaria y secundaria.
+- Enlaces de fuentes mostrados cuando la API los devuelve.
+
+QUÉ TODAVÍA FALTA
+- El selector/lectura de archivos PDF, Word e imágenes.
+- Generación de Word, PDF y PowerPoint.
+- Historial persistente, usuarios y despliegue público.
+Esta versión es para probar localmente. No la publiques sin controles adicionales de seguridad.
+
+Documentación oficial:
+https://docs.x.ai/developers/tools/web-search
+https://api.x.ai/docs
+https://docs.x.ai/developers/pricing
